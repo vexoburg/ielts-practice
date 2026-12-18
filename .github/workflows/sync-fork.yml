@@ -1,8 +1,8 @@
-name: Sync fork with upstream
+name: Auto sync fork (every 5 minutes)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
